@@ -1,14 +1,13 @@
 <div align="center">
 
 <!-- Animated Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6B6B,50:4ECDC4,100:45B7D1&height=250&section=header&text=RUBIX&fontSize=90&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=Production%20Network%20Blocking%20Engine%20with%20Process%20Attribution&descAlignY=55&descSize=18" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6B6B,50:4ECDC4,100:45B7D1&height=250&section=header&text=RUBIX&fontSize=90&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=Network%20Defence%20Engine%20(IDS%2FIPS)%20with%20Process%20Attribution&descAlignY=55&descSize=18" />
 
 <!-- Badges Row 1: Build & Status -->
 <p>
   <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
   <img src="https://img.shields.io/badge/Platform-Linux%20%7C%20Windows-4ECDC4?style=for-the-badge&logo=linux&logoColor=white" alt="Platform" />
   <img src="https://img.shields.io/badge/Kernel-eBPF%20%7C%20Netfilter-FF6B6B?style=for-the-badge&logo=linux&logoColor=white" alt="Kernel" />
-  <img src="https://img.shields.io/badge/License-MIT-45B7D1?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="License" />
 </p>
 
 <!-- Badges Row 2: Performance -->
@@ -54,7 +53,7 @@
 
 ## 🚀 Overview
 
-**RUBIX** is a production-grade network blocking engine that operates at the kernel level, providing real-time threat detection with per-process traffic attribution. Built in Rust for zero-cost abstractions and memory safety, RUBIX achieves **200,000 packets per second** throughput with **sub-millisecond latency**.
+**RUBIX** is a network defence engine (IDS/IPS) that operates at the kernel level, providing real-time threat detection with per-process traffic attribution. Built in Rust for zero-cost abstractions and memory safety, RUBIX achieves **200,000 packets per second** throughput with **sub-millisecond latency**.
 
 ```
 ┌─────────────────────────────────────────────────────────────┐
@@ -118,6 +117,8 @@
 ## 📊 Performance
 
 ### Benchmarks (Intel i7-12700H, 10Gbps NIC)
+
+> Measured on the author's test machine. Reproduce with `cargo bench` in the source repository.
 
 ```
 ┌─────────────────┬──────────┬──────────┬──────────┐
@@ -214,7 +215,7 @@ winget install Insecure.Npcap
 
 ```bash
 # Clone repository
-git clone https://github.com/yourusername/rubix.git
+git clone https://github.com/Rubyy007/Rubix----Packet-Capzzzzz.git rubix
 cd rubix
 
 # Build release binary
@@ -228,12 +229,17 @@ sudo cp target/release/rubix /usr/local/bin/
 sudo mkdir -p /etc/rubix /var/log/rubix
 ```
 
-### Docker
+### Prebuilt binaries (pip installer)
+
+This repository packages prebuilt Windows and Linux binaries with a Python installer (run as Administrator on Windows, or with `sudo` on Linux):
 
 ```bash
-docker pull ghcr.io/yourusername/rubix:latest
-docker run --privileged --net=host   -v /etc/rubix:/etc/rubix   -v /var/log/rubix:/var/log/rubix   ghcr.io/yourusername/rubix
+git clone https://github.com/Rubix-Labz/Rubix--NetDefzzzz.git
+cd Rubix--NetDefzzzz
+pip install .        # copies binaries and configs; installs Npcap on Windows
 ```
+
+The Rust source code lives in [Rubyy007/Rubix----Packet-Capzzzzz](https://github.com/Rubyy007/Rubix----Packet-Capzzzzz).
 
 ---
 
@@ -500,13 +506,13 @@ rubix-cli export stats              # Export metrics
 
 ## 🤝 Contributing
 
-We welcome contributions! Please see our [Contributing Guide](CONTRIBUTING.md) and [Code of Conduct](CODE_OF_CONDUCT.md).
+Issues and suggestions are welcome: open an issue in this repository.
 
 ### Development Setup
 
 ```bash
 # Fork and clone
-git clone https://github.com/yourusername/rubix.git
+git clone https://github.com/Rubyy007/Rubix----Packet-Capzzzzz.git rubix
 cd rubix
 
 # Install dev dependencies
@@ -533,25 +539,9 @@ cargo bench
 
 ## 📜 License
 
-```
-MIT License
+© 2026 Rubix Labz. All rights reserved.
 
-Copyright (c) 2026 [Your Name]
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
-```
+Built by **[Manikkavasakar K](https://github.com/Rubyy007)** at Rubix Labz · [LinkedIn](https://www.linkedin.com/in/manikkavasagar/)
 
 ---
 
@@ -563,14 +553,14 @@ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
 **[⬆ Back to Top](#-table-of-contents)**
 
 <p>
-  <a href="https://github.com/yourusername/rubix/stargazers">
-    <img src="https://img.shields.io/github/stars/yourusername/rubix?style=social" alt="Stars" />
+  <a href="https://github.com/Rubix-Labz/Rubix--NetDefzzzz/stargazers">
+    <img src="https://img.shields.io/github/stars/Rubix-Labz/Rubix--NetDefzzzz?style=social" alt="Stars" />
   </a>
-  <a href="https://github.com/yourusername/rubix/network/members">
-    <img src="https://img.shields.io/github/forks/yourusername/rubix?style=social" alt="Forks" />
+  <a href="https://github.com/Rubix-Labz/Rubix--NetDefzzzz/network/members">
+    <img src="https://img.shields.io/github/forks/Rubix-Labz/Rubix--NetDefzzzz?style=social" alt="Forks" />
   </a>
-  <a href="https://github.com/yourusername/rubix/issues">
-    <img src="https://img.shields.io/github/issues/yourusername/rubix?style=social" alt="Issues" />
+  <a href="https://github.com/Rubix-Labz/Rubix--NetDefzzzz/issues">
+    <img src="https://img.shields.io/github/issues/Rubix-Labz/Rubix--NetDefzzzz?style=social" alt="Issues" />
   </a>
 </p>
 
